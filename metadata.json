@@ -1,0 +1,8 @@
+{
+  "name": "AI Tutor",
+  "description": "The ultimate AI learning platform featuring multimodal tutoring, adaptive quizzes, and instant homework help.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
